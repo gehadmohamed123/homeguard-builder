@@ -1,0 +1,116 @@
+{
+  "cameras": [
+    {
+      "id": "cam-v4",
+      "name": "Wyze Cam v4",
+      "description": "The clearest Wyze Cam ever made.",
+      "image": "/images/cam-v4.png",
+      "price": 27.98,
+      "oldPrice": 35.98,
+      "badge": "Save 22%",
+      "variants": [
+        { "id": "white", "label": "White", "image": "/images/variants/cam-v4-white.png" },
+        { "id": "grey", "label": "Grey", "image": "/images/variants/cam-v4-grey.png" },
+        { "id": "black", "label": "Black", "image": "/images/variants/cam-v4-black.png" }
+      ]
+    },
+    {
+      "id": "cam-pan-v3",
+      "name": "Wyze Cam Pan v3",
+      "description": "360° pan and 180° tilt security camera.",
+      "image": "/images/cam-pan-v3.png",
+      "price": 34.98,
+      "oldPrice": 39.98,
+      "badge": "Save 12%",
+      "variants": [
+        { "id": "white", "label": "White", "image": "/images/variants/cam-pan-v3-white.png" },
+        { "id": "black", "label": "Black", "image": "/images/variants/cam-pan-v3-black.png" }
+      ]
+    },
+    {
+      "id": "cam-floodlight-v2",
+      "name": "Wyze Cam Floodlight v2",
+      "description": "2K floodlight camera with a 160° wide-angle view for your garage.",
+      "image": "/images/cam-floodlight-v2.png",
+      "price": 69.98,
+      "oldPrice": 89.98,
+      "badge": "Save 22%",
+      "variants": [
+        { "id": "white", "label": "White", "image": "/images/variants/cam-floodlight-v2-white.png" },
+        { "id": "black", "label": "Black", "image": "/images/variants/cam-floodlight-v2-black.png" }
+      ]
+    },
+    {
+      "id": "duo-cam-doorbell",
+      "name": "Wyze Duo Cam Doorbell",
+      "description": "Two cameras. Two views. Double the porch protection.",
+      "image": "/images/duo-cam-doorbell.png",
+      "price": 69.98,
+      "variants": []
+    },
+    {
+      "id": "battery-cam-pro",
+      "name": "Wyze Battery Cam Pro",
+      "description": "Protect anywhere. See everything in 2.5K HDR.",
+      "image": "/images/battery-cam-pro.png",
+      "price": 89.98,
+      "variants": [
+        { "id": "white", "label": "White", "image": "/images/variants/battery-cam-pro-white.png" },
+        { "id": "black", "label": "Black", "image": "/images/variants/battery-cam-pro-black.png" }
+      ]
+    }
+  ],
+  "sensors": [
+    {
+      "id": "sense-motion",
+      "name": "Wyze Sense Motion Sensor",
+      "image": "/images/sense-motion.png",
+      "price": 29.99,
+      "variants": []
+    },
+    {
+      "id": "sense-hub",
+      "name": "Wyze Sense Hub (Required)",
+      "image": "/images/sense-hub.png",
+      "price": 0,
+      "oldPrice": 29.92,
+      "required": true,
+      "variants": []
+    }
+  ],
+  "accessories": [
+    {
+      "id": "microsd-256",
+      "name": "Wyze MicroSD Card (256GB)",
+      "image": "/images/microsd.png",
+      "price": 20.98,
+      "variants": []
+    }
+  ],
+  "plan": {
+    "id": "cam-unlimited",
+    "name": "Cam Unlimited",
+    "image": "/images/cam-unlimited.png",
+    "price": 9.99,
+    "oldPrice": 12.99
+  },
+  "shipping": {
+    "name": "Fast Shipping",
+    "image": "/images/shipping.png",
+    "oldPrice": 5.99,
+    "price": 0
+  },
+  "guarantee": "/images/guarantee.png",
+  "financing": "as low as $19.19/mo",
+  "returns": {
+    "title": "30-day hassle-free returns",
+    "text": "If you’re not totally in love with the product, we will refund you 100%."
+  },
+  "initialQuantities": {
+    "cam-v4:white": 1,
+    "cam-pan-v3:white": 2,
+    "sense-motion:default": 2,
+    "sense-hub:default": 1,
+    "microsd-256:default": 2
+  }
+}
